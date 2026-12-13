@@ -2,9 +2,9 @@
 
 <img src="assets/header.svg" alt="Javeria Farhan, designer who can code" width="100%" />
 
-<a href="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&size=22&duration=3000&color=E0457B&center=true&vCenter=true&width=650&lines=Software+Engineering+Student+%40+Virtual+University;Building+Modern+AI+Powered+Products"><img src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&size=22&duration=3000&color=E0457B&center=true&vCenter=true&width=650&lines=Software+Engineering+Student+%40+Virtual+University;Building+Modern+AI+Powered+Products" alt="Typing animation" /></a>
+<a href="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&size=22&duration=3000&color=E0457B&center=true&vCenter=true&width=720&lines=Creative+Director+%26+Design+Engineer;BS+Software+Engineering+%40+Virtual+University;Aspire+Leaders+Graduate+%C2%B7+Open+Source+Contributor"><img src="https://readme-typing-svg.herokuapp.com?font=Plus+Jakarta+Sans&size=22&duration=3000&color=E0457B&center=true&vCenter=true&width=720&lines=Creative+Director+%26+Design+Engineer;BS+Software+Engineering+%40+Virtual+University;Aspire+Leaders+Graduate+%C2%B7+Open+Source+Contributor" alt="Typing animation" /></a>
 
-<h3>Hi, I'm Javeria Farhan, a brand and product designer, and a Software Engineering student at Virtual University of Pakistan.</h3>
+<h3>Hi, I'm Javeria Farhan — Creative Director &amp; Design Engineer, BS Software Engineering student at Virtual University of Pakistan, and Harvard-funded Aspire Leaders Program graduate.</h3>
 
 <a href="https://javeriafarhan.me"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/javeriafarhan"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -20,15 +20,11 @@
 
 ## About Me
 
-- **Hacktoberfest 2026:** Built **[SafarGuard](https://safar-guard.vercel.app)** solo in 1 day for Hacktoberfest Hack Day Lahore × AWS Student Builder Group, while taking part in online events and fest hack days. [Repository](https://github.com/Javeriaf19/SafarGuard)
-- **[SafarGuard](https://safar-guard.vercel.app):** Pakistan's first autonomous winter highway safety radar and collision prevention engine, built solo in 24 hours. [Repository](https://github.com/Javeriaf19/SafarGuard)
-- **[VASLKAAR](https://vaslkaar.vercel.app):** Built an AI-powered operating system for freelancers solo in 5 days for the Pixel Forge AI Hackathon 2026. [Repository](https://github.com/Javeriaf19/vaslkaar)
-- **HEC AI Training:** Took part in 2 hackathons during the programme.
-- **[MLAB.pk](https://mlab.pk):** Full-time remote graphic designer and video editor since 2025.
-- **NoteyStuff:** Project-based brand and product designer: branding, stationery, packaging and social media.
-- **Rewriting the Code:** Active member of the community for women in tech.
-- **Design:** Designing since 2020, starting with free thumbnails and posters. Portfolio: [javeriafarhan.me](https://javeriafarhan.me)
-- **Building:** AI-powered products with JavaScript, Python and AI APIs, using AI-assisted development. Exploring robotics, with early ideas of my own.
+- **Open Source:** Merged contributor to **[SrivarsanK/Glide](https://github.com/SrivarsanK/Glide)** ([PR #90](https://github.com/SrivarsanK/Glide/pull/90) · Closes [#79](https://github.com/SrivarsanK/Glide/issues/79)) and maintainer of **[awesome-mcp-for-creatives](https://github.com/Javeriaf19/awesome-mcp-for-creatives)**.
+- **Leadership & Community:** Graduate of the Harvard-funded **Aspire Leaders Program** (Dec 2026) and active member of **Rewriting the Code (RTC)** for women in tech.
+- **Hackathons:** Built **[SafarGuard](https://safar-guard.vercel.app)** solo in 24 hours for MLH Hacktoberfest Hack Day Lahore × AWS Student Builder Group, and **[VASLKAAR](https://vaslkaar.vercel.app)** solo in 5 days for Pixel Forge AI Hackathon 2026; completed **HEC AI Agentic Training** (2 hackathons).
+- **Industry Roles:** Lead Brand Designer &amp; Digital Marketing Strategist at **Top One Travel &amp; Tours** (first SEO/GEO article drove an inbound lead in 18 hours); Full-time Remote Designer &amp; Video Editor at **[MLAB.pk](https://mlab.pk)** (Top 3 Designers 2025, Reels +78% reach); Product &amp; Brand Designer for **NoteyStuff / MyKitab.pk** (40+ notebooks &amp; packaging, +75% organic growth).
+- **Building:** Bridging visual design, frontend engineering, and AI systems (React, TypeScript, Python, MCP, Gemma 4 Vision). Portfolio: [javeriafarhan.me](https://javeriafarhan.me)
 
 <br>
 
@@ -36,36 +32,84 @@
 
 <br>
 
-## Featured
+## 🚀 Featured Projects
 
-<p align="center">
-  <a href="https://safar-guard.vercel.app"><img src="assets/safarguard_master_logo.png" height="150" alt="SafarGuard Logo" /></a>
-  <a href="https://github.com/Javeriaf19/SafarGuard"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Javeriaf19&repo=SafarGuard&bg_color=0A0A0A&title_color=38BDF8&text_color=FFFFFF&icon_color=06B6D4&border_color=1E293B" height="150" alt="SafarGuard repository" /></a>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://safar-guard.vercel.app">
+        <img src="assets/card-safarguard.png" alt="SafarGuard" width="100%" />
+      </a>
+      <br><br>
+      <a href="https://github.com/Javeriaf19/SafarGuard"><b>SafarGuard</b></a>
+      <p>Autonomous winter highway smog collision radar for Punjab corridors (M-2, M-11, GT Road), fusing AASHTO stopping-distance physics with Google DeepMind Gemma 4 Vision and Roman Urdu voice alerts.</p>
+      <img src="https://img.shields.io/badge/HACKATHON-Built_Solo_in_24h-06B6D4?style=flat-square&labelColor=333333" alt="Hackathon Built Solo in 24h" />
+      <br><br>
+      🔗 <a href="https://github.com/Javeriaf19/SafarGuard">GitHub</a> · <a href="https://safar-guard.vercel.app">Live App</a> · <a href="https://safarguard.streamlit.app">AI Core</a> · <a href="https://drive.google.com/file/d/10WbkxA8PQZYgdati7mDP6A3NZOF2tSXM/view?usp=sharing">Demo</a>
+      <br>
+      <sub><b>Tags:</b> React 19 · TypeScript · Leaflet · Python · Gemma 4 Vision</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://vaslkaar.vercel.app">
+        <img src="assets/card-vaslkaar.png" alt="VASLKAAR" width="100%" />
+      </a>
+      <br><br>
+      <a href="https://github.com/Javeriaf19/vaslkaar"><b>VASLKAAR</b></a>
+      <p>AI-powered Freelancer OS that turns creative work into Behance case studies, 4-slide carousel decks, PDF invoices, client CRM, and AI roadmaps — built solo in 5 days.</p>
+      <img src="https://img.shields.io/badge/HACKATHON-Pixel_Forge_AI_2026-E0457B?style=flat-square&labelColor=333333" alt="Pixel Forge AI Hackathon 2026" />
+      <br><br>
+      🔗 <a href="https://github.com/Javeriaf19/vaslkaar">GitHub</a> · <a href="https://vaslkaar.vercel.app">Live App</a> · <a href="https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os">Devpost</a>
+      <br>
+      <sub><b>Tags:</b> JavaScript · Node.js · Groq SDK · Vercel</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://www.javeriafarhan.me">
+        <img src="assets/card-portfolio.png" alt="Creative Portfolio & Live Studio CMS" width="100%" />
+      </a>
+      <br><br>
+      <a href="https://github.com/Javeriaf19/creative-portfolio"><b>javeriafarhan.me · Studio CMS</b></a>
+      <p>Interactive design-engineering portfolio featuring a 3D 360° project orbit, Bento galleries, iOS reel player, 3D Notebook FlipBook, and a custom SHA-256 PIN-locked in-browser Live Studio CMS.</p>
+      <img src="https://img.shields.io/badge/DESIGN_ENG-Live_Studio_CMS-9333EA?style=flat-square&labelColor=333333" alt="Design Engineering Live Studio CMS" />
+      <br><br>
+      🔗 <a href="https://github.com/Javeriaf19/creative-portfolio">GitHub</a> · <a href="https://www.javeriafarhan.me">Live Site</a>
+      <br>
+      <sub><b>Tags:</b> HTML · CSS · JavaScript · 3D Motion · SHA-256 CMS</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Javeriaf19/awesome-mcp-for-creatives">
+        <img src="assets/card-awesome-mcp.png" alt="awesome-mcp-for-creatives" width="100%" />
+      </a>
+      <br><br>
+      <a href="https://github.com/Javeriaf19/awesome-mcp-for-creatives"><b>awesome-mcp-for-creatives</b></a>
+      <p>Curated, quality-filtered open-source directory of Model Context Protocol (MCP) servers and 5-server starter stacks built specifically for designers, freelancers, and indie builders.</p>
+      <img src="https://img.shields.io/badge/OPEN_SOURCE-MCP_Directory-6366F1?style=flat-square&labelColor=333333" alt="Open Source MCP Directory" />
+      <br><br>
+      🔗 <a href="https://github.com/Javeriaf19/awesome-mcp-for-creatives">GitHub Repo</a>
+      <br>
+      <sub><b>Tags:</b> MCP · AI Agents · Creative Workflows · MIT</sub>
+    </td>
+  </tr>
+</table>
 
-**SafarGuard** is an autonomous winter highway safety radar and collision prevention engine for Pakistan's fog corridors (M-2, M-11, GT Road). It integrates AASHTO Stopping Sight Distance (SSD) physics with real-time Punjab telemetry, Night HUD driver guidance, and an urgent Roman Urdu audio beacon to prevent mass pileups before they happen. I built it solo in 1 day for Hacktoberfest Hack Day Lahore × AWS Student Builder Group. [Live Web App](https://safar-guard.vercel.app) · [AI Core](https://safarguard.streamlit.app) · [Demo Video](https://drive.google.com/file/d/10WbkxA8PQZYgdati7mDP6A3NZOF2tSXM/view?usp=sharing)
+<br>
 
-<p align="center">
-  <a href="https://vaslkaar.vercel.app"><img src="assets/vaslkaar-logo.svg" height="150" alt="VASLKAAR Logo" /></a>
-  <a href="https://github.com/Javeriaf19/vaslkaar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Javeriaf19&repo=vaslkaar&bg_color=0A0A0A&title_color=E0457B&text_color=FFFFFF&icon_color=C9B3F2&border_color=2A222F" height="150" alt="VASLKAAR repository" /></a>
-</p>
+## 🌐 Open Source Contributions
 
-**VASLKAAR** is an AI-powered operating system for freelancers. It turns creative work into case studies and carousel decks, and handles invoices, a client CRM and AI roadmaps. I built it solo in 5 days for the Pixel Forge AI Hackathon 2026. [Live demo](https://vaslkaar.vercel.app)
+| Repository | PR / Role | Status | What I Shipped |
+| :--- | :--- | :---: | :--- |
+| **[SrivarsanK/Glide](https://github.com/SrivarsanK/Glide)**<br><sub>Local-first visual editor for React, Vue, Svelte &amp; Astro</sub> | **[PR #90](https://github.com/SrivarsanK/Glide/pull/90)**<br><sub>Closes [#79](https://github.com/SrivarsanK/Glide/issues/79)</sub> | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white) | Authored the official [Next.js + Tailwind v4 quick-test guide](https://github.com/SrivarsanK/Glide/blob/main/docs/guides/nextjs-tailwind-v4.md) for plugin-free visual editing — covering `@theme` PostCSS token writes, `WATCH AST` diffs, class-expression &amp; spread rules, and `UNMAPPED_SOURCE` boundaries. Verified against the codebase &amp; merged into `main`. |
+| **[Javeriaf19/awesome-mcp-for-creatives](https://github.com/Javeriaf19/awesome-mcp-for-creatives)**<br><sub>Curated MCP server directory for creative tech</sub> | **Creator &amp; Maintainer** | ![Active](https://img.shields.io/badge/MAINTAINING-E0457B?style=flat-square&logo=opensourceinitiative&logoColor=white) | Designed and maintain a job-to-be-done MCP catalog covering Figma, Canva, Blender, Gmail/Calendar, Notion, FFmpeg, and Zapier workflows with MIT licensing and contributor guidelines. |
 
-<p align="center">
-  <a href="https://github.com/Javeriaf19/awesome-mcp-for-creatives"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Javeriaf19&repo=awesome-mcp-for-creatives&bg_color=0A0A0A&title_color=E0457B&text_color=FFFFFF&icon_color=C9B3F2&border_color=2A222F" height="150" alt="awesome-mcp-for-creatives repository" /></a>
-</p>
-
-**[awesome-mcp-for-creatives](https://github.com/Javeriaf19/awesome-mcp-for-creatives)** is a curated, open-source directory of Model Context Protocol (MCP) servers, tools, and workflows designed specifically for creative technologists, designers, and indie builders.
-
-<!-- Add new projects here in the same format -->
+<br>
 
 ## Tech & Creative Stack
 
 <h3 align="center">Programming & Frameworks</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,html,css,tailwind,nodejs,python,cpp,vercel,git,github,vscode&perline=11" alt="Programming tools" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,tailwind,nodejs,python,cpp,vercel,git,github,vscode&perline=13" alt="Programming tools" />
 </p>
 
 <h3 align="center">Creative Suite & Video</h3>
@@ -74,51 +118,50 @@
   <img src="assets/creative-tools.svg" alt="Creative tools" />
 </p>
 
-<h3 align="center">AI Engineering & Inference</h3>
+<h3 align="center">AI Engineering & Production</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Groq_SDK-F59E0B?style=for-the-badge&logo=groq&logoColor=black" alt="Groq SDK" />
   <img src="https://img.shields.io/badge/Claude_AI-000000?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
   <img src="https://img.shields.io/badge/ChatGPT_OpenAI-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT OpenAI" />
-  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Google_Gemini_%26_Gemma_4-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini & Gemma 4" />
   <img src="https://img.shields.io/badge/ElevenLabs-111111?style=for-the-badge&logo=elevenlabs&logoColor=white" alt="ElevenLabs" />
   <img src="https://img.shields.io/badge/Agentic_AI_%26_MCP-6366F1?style=for-the-badge" alt="Agentic AI & MCP" />
+  <img src="https://img.shields.io/badge/Midjourney_%C2%B7_Runway_%C2%B7_Veo_3_%C2%B7_Higgsfield-E0457B?style=for-the-badge" alt="AI Video & Image Production" />
 </p>
 
 ## Journey
 
 <img src="assets/timeline.svg" alt="Journey from 2020 to 2026" width="100%" />
 
-Exploring robotics now, with early ideas and learning in public.
+Exploring agentic systems, design engineering, and robotics — building and learning in public.
 
 ## Certifications & Achievements
 
 <p align="center">
-  <!-- TODO: link to credential URL (owner to provide) -->
+  <a href="https://www.linkedin.com/in/javeriafarhan"><img src="https://img.shields.io/badge/Aspire_Leaders_Program-Graduate_(Harvard--Funded)-A51C30?style=for-the-badge" alt="Aspire Leaders Program Graduate" /></a>
+  <a href="https://github.com/SrivarsanK/Glide/pull/90"><img src="https://img.shields.io/badge/Open_Source-Glide_PR_%2390_Merged-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="Glide Open Source Contributor" /></a>
   <a href="https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os"><img src="https://img.shields.io/badge/Pixel_Forge_AI_Hackathon_2026-Devpost-E0457B?style=for-the-badge&logo=devpost&logoColor=white" alt="Pixel Forge AI Hackathon 2026" /></a>
-  <!-- TODO: link to credential URL (owner to provide) -->
-  <a href="https://www.credly.com/badges/c1d177ca-bb5b-469e-8c7a-e1e9b1ed41b5/public_url"><img src="https://img.shields.io/badge/IBM-AI_Essentials_V2-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Artificial Intelligence Essentials V2" /></a>
-  <!-- TODO: link to credential URL (owner to provide) -->
-  <a href="https://www.credly.com/badges/69fda463-8bf8-45ba-bdd0-5109a0ea9800/public_url"><img src="https://img.shields.io/badge/Cisco-C++_Essentials_1-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco C++ Essentials 1" /></a>
-  <!-- TODO: link to credential URL (owner to provide) -->
-  <a href="https://quiz.ideagist.com/ideagist-certificate?cert_hash=8ca12c00d3a1f031"><img src="https://img.shields.io/badge/Pak_Angels-Gen_AI_App_Developer-B01650?style=for-the-badge" alt="Gen AI Application Developer Certificate" /></a>
+  <a href="https://www.linkedin.com/in/javeriafarhan"><img src="https://img.shields.io/badge/MLAB.pk-Top_3_Designers_2025-111111?style=for-the-badge" alt="MLAB Top 3 Designers 2025" /></a>
 </p>
 
 <p align="center">
-  <!-- TODO: link to credential URL (owner to provide) -->
+  <a href="https://www.credly.com/badges/c1d177ca-bb5b-469e-8c7a-e1e9b1ed41b5/public_url"><img src="https://img.shields.io/badge/IBM-AI_Essentials_V2-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Artificial Intelligence Essentials V2" /></a>
+  <a href="https://www.credly.com/badges/69fda463-8bf8-45ba-bdd0-5109a0ea9800/public_url"><img src="https://img.shields.io/badge/Cisco-C++_Essentials_1-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco C++ Essentials 1" /></a>
+  <a href="https://quiz.ideagist.com/ideagist-certificate?cert_hash=8ca12c00d3a1f031"><img src="https://img.shields.io/badge/Pak_Angels-Gen_AI_App_Developer-B01650?style=for-the-badge" alt="Gen AI Application Developer Certificate" /></a>
   <a href="https://www.cloudskillsboost.google/public_profiles/8564170b-15f0-4e59-b414-d97a8ae94234/badges/13753814"><img src="https://img.shields.io/badge/Google_Cloud-Generative_AI-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Generative AI" /></a>
-  <!-- TODO: link to credential URL (owner to provide) -->
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/javeriafarhan/overlay/Certifications/151942224/treasury/?profileId=ACoAAEJJQ4IBugW5NJUClw8bcGqd8CIeYnseXXs"><img src="https://img.shields.io/badge/IDR-Design_Merit_Winner-C9B3F2?style=for-the-badge" alt="IDR Design Merit Winner" /></a>
-  <!-- TODO: link to credential URL (owner to provide) -->
   <a href="https://www.linkedin.com/in/javeriafarhan/details/certifications/"><img src="https://img.shields.io/badge/Adobe_Certified-Designer-B01650?style=for-the-badge&logo=adobe&logoColor=white" alt="Adobe Certified Designer" /></a>
-  <!-- TODO: link to credential URL (owner to provide) -->
-  <a href="https://www.linkedin.com/in/javeriafarhan/details/certifications/"><img src="https://img.shields.io/badge/HEC_AI_Training-Participant-0A0A0A?style=for-the-badge" alt="HEC AI Training participant" /></a>
+  <a href="https://www.linkedin.com/in/javeriafarhan/details/certifications/"><img src="https://img.shields.io/badge/HEC_AI_Training-2_Hackathons-0A0A0A?style=for-the-badge" alt="HEC AI Training" /></a>
 </p>
 
 ## GitHub Stats & Streaks
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Javeriaf19&show_icons=true&hide_border=true&count_private=true&hide_rank=true&hide=prs,issues,contribs&bg_color=000000&title_color=E0457B&icon_color=C9B3F2&text_color=E5E5E5" height="155" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=Javeriaf19&show_icons=true&hide_border=true&count_private=true&hide_rank=true&bg_color=000000&title_color=E0457B&icon_color=C9B3F2&text_color=E5E5E5" height="155" alt="GitHub Stats" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Javeriaf19&background=000000&ring=E0457B&fire=C9B3F2&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E0457B&sideLabels=B4ADBF&dates=B4ADBF&hide_border=true" height="155" alt="GitHub Streak" />
 </p>
 
@@ -144,9 +187,9 @@ Exploring robotics now, with early ideas and learning in public.
 
 <div align="center">
 
-*Design makes it intuitive. Code makes it robust. AI makes it scalable.*
+*Design makes it clear. Code makes it real. AI makes it scale.*
 
-Open to design collaborations, remote design or front-end internships, and open source.
+Open to 2027 Design Engineering &amp; Frontend internships, open-source collaborations, and creative-tech builds.
 
 <br>
 
