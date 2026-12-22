@@ -129,6 +129,8 @@
       .steam-b { animation: steamRise 2.7s steps(6, end) 1.35s infinite; }
       .city-1 { animation: cityBlink 5.4s steps(1, end) infinite; }
       .city-2 { animation: cityBlink 7.2s steps(1, end) 2.1s infinite; }
+
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
