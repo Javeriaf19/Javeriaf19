@@ -23,7 +23,7 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -36,7 +36,7 @@
       <p>Autonomous winter highway smog collision radar for Punjab corridors (M-2, M-11, GT Road), fusing AASHTO stopping-distance physics with Google DeepMind Gemma 4 Vision and Roman Urdu voice alerts.</p>
       <img src="https://img.shields.io/badge/HACKATHON-Built_Solo_in_24h-06B6D4?style=flat-square&labelColor=333333" alt="Hackathon Built Solo in 24h" />
       <br><br>
-      🔗 <a href="https://github.com/Javeriaf19/SafarGuard">GitHub</a> · <a href="https://safar-guard.vercel.app">Live App</a> · <a href="https://safarguard.streamlit.app">AI Core</a> · <a href="https://drive.google.com/file/d/10WbkxA8PQZYgdati7mDP6A3NZOF2tSXM/view?usp=sharing">Demo</a>
+      <a href="https://github.com/Javeriaf19/SafarGuard">GitHub</a> · <a href="https://safar-guard.vercel.app">Live App</a> · <a href="https://safarguard.streamlit.app">AI Core</a> · <a href="https://drive.google.com/file/d/10WbkxA8PQZYgdati7mDP6A3NZOF2tSXM/view?usp=sharing">Demo</a>
       <br>
       <sub><b>Tags:</b> React 19 · TypeScript · Leaflet · Python · Gemma 4 Vision</sub>
     </td>
@@ -49,7 +49,7 @@
       <p>AI-powered Freelancer OS that turns creative work into Behance case studies, 4-slide carousel decks, PDF invoices, client CRM, and AI roadmaps — built solo in 5 days.</p>
       <img src="https://img.shields.io/badge/HACKATHON-Pixel_Forge_AI_2026-E0457B?style=flat-square&labelColor=333333" alt="Pixel Forge AI Hackathon 2026" />
       <br><br>
-      🔗 <a href="https://github.com/Javeriaf19/vaslkaar">GitHub</a> · <a href="https://vaslkaar.vercel.app">Live App</a> · <a href="https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os">Devpost</a>
+      <a href="https://github.com/Javeriaf19/vaslkaar">GitHub</a> · <a href="https://vaslkaar.vercel.app">Live App</a> · <a href="https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os">Devpost</a>
       <br>
       <sub><b>Tags:</b> JavaScript · Node.js · Groq SDK · Vercel</sub>
     </td>
@@ -64,7 +64,7 @@
       <p>Interactive design-engineering portfolio featuring a 3D 360° project orbit, Bento galleries, iOS reel player, 3D Notebook FlipBook, and a custom SHA-256 PIN-locked in-browser Live Studio CMS.</p>
       <img src="https://img.shields.io/badge/DESIGN_ENG-Live_Studio_CMS-9333EA?style=flat-square&labelColor=333333" alt="Design Engineering Live Studio CMS" />
       <br><br>
-      🔗 <a href="https://github.com/Javeriaf19/creative-portfolio">GitHub</a> · <a href="https://www.javeriafarhan.me">Live Site</a>
+      <a href="https://github.com/Javeriaf19/creative-portfolio">GitHub</a> · <a href="https://www.javeriafarhan.me">Live Site</a>
       <br>
       <sub><b>Tags:</b> HTML · CSS · JavaScript · 3D Motion · SHA-256 CMS</sub>
     </td>
@@ -77,7 +77,7 @@
       <p>Curated, quality-filtered open-source directory of Model Context Protocol (MCP) servers and 5-server starter stacks built specifically for designers, freelancers, and indie builders.</p>
       <img src="https://img.shields.io/badge/OPEN_SOURCE-MCP_Directory-6366F1?style=flat-square&labelColor=333333" alt="Open Source MCP Directory" />
       <br><br>
-      🔗 <a href="https://github.com/Javeriaf19/awesome-mcp-for-creatives">GitHub Repo</a>
+      <a href="https://github.com/Javeriaf19/awesome-mcp-for-creatives">GitHub Repo</a>
       <br>
       <sub><b>Tags:</b> MCP · AI Agents · Creative Workflows · MIT</sub>
     </td>
@@ -86,7 +86,7 @@
 
 ---
 
-## 🌐 Open Source Contributions
+## Open Source Contributions
 
 | Repository | PR / Role | Status | What I Shipped |
 | :--- | :--- | :---: | :--- |
@@ -98,7 +98,7 @@
 
 ---
 
-## 🛠️ Core Stack
+## Core Stack
 
 | Domain | Tools &amp; Technologies |
 | :--- | :--- |
@@ -108,7 +108,7 @@
 
 ---
 
-## 🏆 Achievements &amp; Certifications
+## Achievements &amp; Certifications
 
 - **Programs &amp; Open Source:** Harvard-funded **Aspire Leaders Program Graduate** (Dec 2026) · Merged Contributor to **[devicons/devicon (PR #3008 · 11.9k ★)](https://github.com/devicons/devicon/pull/3008)** &amp; **[SrivarsanK/Glide (PR #90)](https://github.com/SrivarsanK/Glide/pull/90)**
 - **Hackathons:** **[Pixel Forge AI Hackathon 2026 (VASLKAAR)](https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os)** · **MLH Hacktoberfest Hack Day Lahore × AWS SBG** (`SafarGuard`) · **HEC AI Agentic Training** (2 hackathons)
