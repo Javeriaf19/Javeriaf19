@@ -17,7 +17,7 @@
 
 ---
 
-- **Open Source &amp; Community:** Merged contributor to **[SrivarsanK/Glide](https://github.com/SrivarsanK/Glide)** ([PR #90](https://github.com/SrivarsanK/Glide/pull/90) · Closes [#79](https://github.com/SrivarsanK/Glide/issues/79)), maintainer of **[awesome-mcp-for-creatives](https://github.com/Javeriaf19/awesome-mcp-for-creatives)**, **Aspire Leaders Program** graduate (Dec 2026), and **Rewriting the Code (RTC)** member.
+- **Open Source &amp; Community:** Merged contributor to **[devicons/devicon](https://github.com/devicons/devicon)** (11.9k ★ · [PR #3008](https://github.com/devicons/devicon/pull/3008)) &amp; **[SrivarsanK/Glide](https://github.com/SrivarsanK/Glide)** ([PR #90](https://github.com/SrivarsanK/Glide/pull/90)), maintainer of **[awesome-mcp-for-creatives](https://github.com/Javeriaf19/awesome-mcp-for-creatives)**, **Aspire Leaders Program** graduate (Dec 2026), and **Rewriting the Code (RTC)** member.
 - **Shipping &amp; Industry:** Built **[SafarGuard](https://safar-guard.vercel.app)** solo in 24h and **[VASLKAAR](https://vaslkaar.vercel.app)** solo in 5 days; Lead Brand Designer &amp; Strategist at **Top One Travel &amp; Tours** (18h inbound SEO/GEO lead), Designer &amp; Editor at **[MLAB.pk](https://mlab.pk)** (Top 3 Designers 2025, +78% Reels reach), and Product Designer for **NoteyStuff / MyKitab.pk** (40+ notebooks, +75% organic growth).
 - **Focus:** Frontend engineering, design systems, MCP/agentic workflows, and interactive web tools — open to **2027 Design Engineering / Frontend internships** and open-source collaborations.
 
@@ -93,6 +93,8 @@
 | **[SrivarsanK/Glide](https://github.com/SrivarsanK/Glide)**<br><sub>Local-first visual editor for React, Vue, Svelte &amp; Astro</sub> | **[PR #90](https://github.com/SrivarsanK/Glide/pull/90)**<br><sub>Closes [#79](https://github.com/SrivarsanK/Glide/issues/79)</sub> | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white) | Authored the official [Next.js + Tailwind v4 quick-test guide](https://github.com/SrivarsanK/Glide/blob/main/docs/guides/nextjs-tailwind-v4.md) for plugin-free visual editing — covering `@theme` PostCSS token writes, `WATCH AST` diffs, class-expression &amp; spread rules, and `UNMAPPED_SOURCE` boundaries. Verified against the codebase &amp; merged into `main`. |
 | **[Javeriaf19/awesome-mcp-for-creatives](https://github.com/Javeriaf19/awesome-mcp-for-creatives)**<br><sub>Curated MCP server directory for creative tech</sub> | **Creator &amp; Maintainer** | ![Active](https://img.shields.io/badge/MAINTAINING-E0457B?style=flat-square&logo=opensourceinitiative&logoColor=white) | Designed and maintain a job-to-be-done MCP catalog covering Figma, Canva, Blender, Gmail/Calendar, Notion, FFmpeg, and Zapier workflows with MIT licensing and contributor guidelines. |
 
+<a href="https://github.com/devicons/devicon/pull/3008"><img src="assets/oss-devicon-trino.png" alt="Merged Trino 4-variant icon set in devicons/devicon PR #3008" width="100%" /></a>
+
 ---
 
 ## 🛠️ Core Stack
@@ -107,7 +109,7 @@
 
 ## 🏆 Achievements &amp; Certifications
 
-- **Programs &amp; Open Source:** Harvard-funded **Aspire Leaders Program Graduate** (Dec 2026) · Merged Contributor to **[SrivarsanK/Glide (PR #90)](https://github.com/SrivarsanK/Glide/pull/90)**
+- **Programs &amp; Open Source:** Harvard-funded **Aspire Leaders Program Graduate** (Dec 2026) · Merged Contributor to **[devicons/devicon (PR #3008 · 11.9k ★)](https://github.com/devicons/devicon/pull/3008)** &amp; **[SrivarsanK/Glide (PR #90)](https://github.com/SrivarsanK/Glide/pull/90)**
 - **Hackathons:** **[Pixel Forge AI Hackathon 2026 (VASLKAAR)](https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os)** · **MLH Hacktoberfest Hack Day Lahore × AWS SBG** (`SafarGuard`) · **HEC AI Agentic Training** (2 hackathons)
 - **Awards:** **Top 3 Designers — MLAB.pk** (2025) · **[Merit Winner — IDR International Poster Competition (Sri Lanka)](https://www.linkedin.com/in/javeriafarhan/overlay/Certifications/151942224/treasury/?profileId=ACoAAEJJQ4IBugW5NJUClw8bcGqd8CIeYnseXXs)**
 - **Certifications:** [IBM AI Essentials V2](https://www.credly.com/badges/c1d177ca-bb5b-469e-8c7a-e1e9b1ed41b5/public_url) · [Cisco C++ Essentials 1](https://www.credly.com/badges/69fda463-8bf8-45ba-bdd0-5109a0ea9800/public_url) · [Google Cloud Generative AI](https://www.cloudskillsboost.google/public_profiles/8564170b-15f0-4e59-b414-d97a8ae94234/badges/13753814) · [Pak Angels Gen AI App Developer](https://quiz.ideagist.com/ideagist-certificate?cert_hash=8ca12c00d3a1f031) · [Adobe Certified Designer](https://www.linkedin.com/in/javeriafarhan/details/certifications/)
