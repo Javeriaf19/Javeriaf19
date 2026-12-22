@@ -23,6 +23,16 @@
 
 ---
 
+## Open Source Contributions
+
+| Repository | PR / Role | Status | What I Shipped |
+| :--- | :--- | :---: | :--- |
+| **[devicons/devicon](https://github.com/devicons/devicon)** (11.9k ★)<br><sub>Developer icon &amp; font library used across millions of repos</sub> | **[PR #3008](https://github.com/devicons/devicon/pull/3008)**<br><sub>Closes [#2154](https://github.com/devicons/devicon/issues/2154)</sub> | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white) | Shipped the official **Trino** 4-variant vector icon set (`original`, `original-wordmark`, `plain`, `plain-wordmark`) baked into `128×128` viewBox with zero-stroke IcoMoon-ready compound font glyphs and sorted `devicon.json` metadata.<br><br><a href="https://github.com/devicons/devicon/pull/3008"><img src="assets/oss-devicon-trino.png" alt="Merged Trino 4-variant icon set in devicons/devicon PR #3008" width="100%" /></a> |
+| **[SrivarsanK/Glide](https://github.com/SrivarsanK/Glide)**<br><sub>Local-first visual editor for React, Vue, Svelte &amp; Astro</sub> | **[PR #90](https://github.com/SrivarsanK/Glide/pull/90)**<br><sub>Closes [#79](https://github.com/SrivarsanK/Glide/issues/79)</sub> | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white) | Authored the official [Next.js + Tailwind v4 quick-test guide](https://github.com/SrivarsanK/Glide/blob/main/docs/guides/nextjs-tailwind-v4.md) for plugin-free visual editing — covering `@theme` PostCSS token writes, `WATCH AST` diffs, class-expression &amp; spread rules, and `UNMAPPED_SOURCE` boundaries. Verified against the codebase &amp; merged into `main`. |
+| **[Javeriaf19/awesome-mcp-for-creatives](https://github.com/Javeriaf19/awesome-mcp-for-creatives)**<br><sub>Curated MCP server directory for creative tech</sub> | **Creator &amp; Maintainer** | ![Active](https://img.shields.io/badge/MAINTAINING-E0457B?style=flat-square&logo=opensourceinitiative&logoColor=white) | Designed and maintain a job-to-be-done MCP catalog covering Figma, Canva, Blender, Gmail/Calendar, Notion, FFmpeg, and Zapier workflows with MIT licensing and contributor guidelines. |
+
+---
+
 ## Featured Projects
 
 <table>
@@ -83,16 +93,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## Open Source Contributions
-
-| Repository | PR / Role | Status | What I Shipped |
-| :--- | :--- | :---: | :--- |
-| **[devicons/devicon](https://github.com/devicons/devicon)** (11.9k ★)<br><sub>Developer icon &amp; font library used across millions of repos</sub> | **[PR #3008](https://github.com/devicons/devicon/pull/3008)**<br><sub>Closes [#2154](https://github.com/devicons/devicon/issues/2154)</sub> | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white) | Shipped the official **Trino** 4-variant vector icon set (`original`, `original-wordmark`, `plain`, `plain-wordmark`) baked into `128×128` viewBox with zero-stroke IcoMoon-ready compound font glyphs and sorted `devicon.json` metadata.<br><br><a href="https://github.com/devicons/devicon/pull/3008"><img src="assets/oss-devicon-trino.png" alt="Merged Trino 4-variant icon set in devicons/devicon PR #3008" width="100%" /></a> |
-| **[SrivarsanK/Glide](https://github.com/SrivarsanK/Glide)**<br><sub>Local-first visual editor for React, Vue, Svelte &amp; Astro</sub> | **[PR #90](https://github.com/SrivarsanK/Glide/pull/90)**<br><sub>Closes [#79](https://github.com/SrivarsanK/Glide/issues/79)</sub> | ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white) | Authored the official [Next.js + Tailwind v4 quick-test guide](https://github.com/SrivarsanK/Glide/blob/main/docs/guides/nextjs-tailwind-v4.md) for plugin-free visual editing — covering `@theme` PostCSS token writes, `WATCH AST` diffs, class-expression &amp; spread rules, and `UNMAPPED_SOURCE` boundaries. Verified against the codebase &amp; merged into `main`. |
-| **[Javeriaf19/awesome-mcp-for-creatives](https://github.com/Javeriaf19/awesome-mcp-for-creatives)**<br><sub>Curated MCP server directory for creative tech</sub> | **Creator &amp; Maintainer** | ![Active](https://img.shields.io/badge/MAINTAINING-E0457B?style=flat-square&logo=opensourceinitiative&logoColor=white) | Designed and maintain a job-to-be-done MCP catalog covering Figma, Canva, Blender, Gmail/Calendar, Notion, FFmpeg, and Zapier workflows with MIT licensing and contributor guidelines. |
 
 ---
 
