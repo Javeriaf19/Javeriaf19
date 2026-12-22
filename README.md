@@ -76,6 +76,21 @@
 
 ---
 
+## Experience
+
+- **Top One Travel &amp; Tours** — Lead Brand Designer &amp; Digital Strategist *(Nov 2026 – Present)*: Brand identity, print, Reels, and local search/WhatsApp lead funnel.
+- **NoteyStuff / MyKitab.pk** — Product &amp; Graphic Designer *(2026 – Present)*: Brand identity, packaging, and 40+ notebook designs (+75% organic reach &amp; leads).
+- **MLAB.pk** — Designer &amp; Video Editor *(Apr 2025 – Present)*: Managed 8–12 brand accounts; Reels lifted reach by 78% (Top 3 Designers, 2025).
+
+---
+
+## Highlights
+
+- **Programs:** Aspire Leaders Program graduate (founded at Harvard) · Rewriting the Code (RTC) member
+- **Awards &amp; Hackathons:** Merit Winner, [IDR Poster Competition (Sri Lanka)](https://www.linkedin.com/in/javeriafarhan/overlay/Certifications/151942224/treasury/?profileId=ACoAAEJJQ4IBugW5NJUClw8bcGqd8CIeYnseXXs) · Top 3 Designers, MLAB.pk (2025) · [Pixel Forge AI Hackathon](https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os) · MLH Hack Day Lahore
+- **Certifications:** [IBM AI Essentials V2](https://www.credly.com/badges/c1d177ca-bb5b-469e-8c7a-e1e9b1ed41b5/public_url) · [Cisco C++ Essentials 1](https://www.credly.com/badges/69fda463-8bf8-45ba-bdd0-5109a0ea9800/public_url) · [Google Cloud Generative AI](https://www.cloudskillsboost.google/public_profiles/8564170b-15f0-4e59-b414-d97a8ae94234/badges/13753814) · [Adobe Certified Designer](https://www.linkedin.com/in/javeriafarhan/details/certifications/)
+
+---
 <p align="center">
   <sub>Open to 2027 Design Engineering &amp; Frontend internships · <a href="mailto:javeriafarhan19@gmail.com">javeriafarhan19@gmail.com</a></sub>
 </p>
