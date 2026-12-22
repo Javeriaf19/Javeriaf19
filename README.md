@@ -37,7 +37,7 @@
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <a href="https://safar-guard.vercel.app">
         <img src="assets/card-safarguard.png" alt="SafarGuard" width="100%" />
       </a>
@@ -50,7 +50,7 @@
       <br>
       <sub><b>Tags:</b> React 19 · TypeScript · Leaflet · Python · Gemma 4 Vision</sub>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <a href="https://vaslkaar.vercel.app">
         <img src="assets/card-vaslkaar.png" alt="VASLKAAR" width="100%" />
       </a>
@@ -61,41 +61,25 @@
       <br><br>
       <a href="https://github.com/Javeriaf19/vaslkaar">GitHub</a> · <a href="https://vaslkaar.vercel.app">Live App</a> · <a href="https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os">Devpost</a>
       <br>
-      <sub><b>Tags:</b> JavaScript · Node.js · Groq SDK · Vercel</sub>
+      <sub><b>Tags:</b> React · TypeScript · Tailwind · AI Workflows · PDF</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <a href="https://www.javeriafarhan.me">
-        <img src="assets/card-portfolio.png" alt="Creative Portfolio & Live Studio CMS" width="100%" />
+        <img src="assets/card-portfolio.png" alt="javeriafarhan.me Interactive Portfolio" width="100%" />
       </a>
       <br><br>
-      <a href="https://github.com/Javeriaf19/creative-portfolio"><b>javeriafarhan.me · Studio CMS</b></a>
-      <p>Interactive design-engineering portfolio featuring a 3D 360° project orbit, Bento galleries, iOS reel player, 3D Notebook FlipBook, and a custom SHA-256 PIN-locked in-browser Live Studio CMS.</p>
-      <img src="https://img.shields.io/badge/DESIGN_ENG-Live_Studio_CMS-9333EA?style=flat-square&labelColor=333333" alt="Design Engineering Live Studio CMS" />
+      <a href="https://github.com/Javeriaf19/creative-portfolio"><b>javeriafarhan.me</b></a>
+      <p>Interactive design-engineering portfolio featuring a 3D 360° project orbit, Framer Bento galleries, custom iOS Phone video player, and 3D Notebook FlipBook.</p>
+      <img src="https://img.shields.io/badge/DESIGN_ENG-Interactive_3D_UI-9333EA?style=flat-square&labelColor=333333" alt="Design Engineering Interactive 3D UI" />
       <br><br>
       <a href="https://github.com/Javeriaf19/creative-portfolio">GitHub</a> · <a href="https://www.javeriafarhan.me">Live Site</a>
       <br>
-      <sub><b>Tags:</b> HTML · CSS · JavaScript · 3D Motion · SHA-256 CMS</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/Javeriaf19/awesome-mcp-for-creatives">
-        <img src="assets/card-awesome-mcp.png" alt="awesome-mcp-for-creatives" width="100%" />
-      </a>
-      <br><br>
-      <a href="https://github.com/Javeriaf19/awesome-mcp-for-creatives"><b>awesome-mcp-for-creatives</b></a>
-      <p>Curated, quality-filtered open-source directory of Model Context Protocol (MCP) servers and 5-server starter stacks built specifically for designers, freelancers, and indie builders.</p>
-      <img src="https://img.shields.io/badge/OPEN_SOURCE-MCP_Directory-6366F1?style=flat-square&labelColor=333333" alt="Open Source MCP Directory" />
-      <br><br>
-      <a href="https://github.com/Javeriaf19/awesome-mcp-for-creatives">GitHub Repo</a>
-      <br>
-      <sub><b>Tags:</b> MCP · AI Agents · Creative Workflows · MIT</sub>
+      <sub><b>Tags:</b> HTML · CSS · JavaScript · 3D Motion · Bento UI</sub>
     </td>
   </tr>
 </table>
 
 ---
-
 ## Core Stack
 
 | Domain | Tools &amp; Technologies |
