@@ -13,36 +13,27 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://safar-guard.vercel.app">
-        <img src="assets/card-safarguard.png" alt="SafarGuard" width="100%" />
-      </a>
-      <br><br>
-      <a href="https://github.com/Javeriaf19/SafarGuard"><b>SafarGuard</b></a>
-      <p>24h hackathon prototype warning drivers about Punjab highway smog collision risk using AASHTO stopping-distance math, Gemma 4 Vision, and Roman Urdu voice alerts.</p>
-      <a href="https://github.com/Javeriaf19/SafarGuard">GitHub</a> · <a href="https://safar-guard.vercel.app">Live App</a> · <a href="https://safarguard.streamlit.app">AI Core</a> · <a href="https://drive.google.com/file/d/10WbkxA8PQZYgdati7mDP6A3NZOF2tSXM/view?usp=sharing">Demo</a>
-      <br>
-      <sub>React 19 · TypeScript · Leaflet · Python · Gemma 4 Vision</sub>
+        <img src="assets/card-safarguard.png" alt="SafarGuard" width="88%" />
+      </a><br>
+      <a href="https://github.com/Javeriaf19/SafarGuard"><b>SafarGuard</b></a><br>
+      <sub>Highway smog collision solver using AASHTO physics &amp; Gemma 4 Vision.</sub><br>
+      <sub><a href="https://github.com/Javeriaf19/SafarGuard">GitHub</a> · <a href="https://safar-guard.vercel.app">Live</a> · <a href="https://safarguard.streamlit.app">AI Core</a> · <a href="https://drive.google.com/file/d/10WbkxA8PQZYgdati7mDP6A3NZOF2tSXM/view?usp=sharing">Demo</a></sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://vaslkaar.vercel.app">
-        <img src="assets/card-vaslkaar.png" alt="VASLKAAR" width="100%" />
-      </a>
-      <br><br>
-      <a href="https://github.com/Javeriaf19/vaslkaar"><b>VASLKAAR</b></a>
-      <p>AI Freelancer OS built solo in 5 days for Pixel Forge AI Hackathon: generates case studies, 4-slide decks, PDF invoices, and client CRM roadmaps.</p>
-      <a href="https://github.com/Javeriaf19/vaslkaar">GitHub</a> · <a href="https://vaslkaar.vercel.app">Live App</a> · <a href="https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os">Devpost</a>
-      <br>
-      <sub>React · TypeScript · Tailwind · AI Workflows · PDF</sub>
+        <img src="assets/card-vaslkaar.png" alt="VASLKAAR" width="88%" />
+      </a><br>
+      <a href="https://github.com/Javeriaf19/vaslkaar"><b>VASLKAAR</b></a><br>
+      <sub>AI Freelancer OS for case studies, decks, PDF invoices &amp; client CRM.</sub><br>
+      <sub><a href="https://github.com/Javeriaf19/vaslkaar">GitHub</a> · <a href="https://vaslkaar.vercel.app">Live</a> · <a href="https://devpost.com/software/vaslkaar-the-all-in-one-ai-freelancer-os">Devpost</a></sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://www.javeriafarhan.me">
-        <img src="assets/card-portfolio.png" alt="javeriafarhan.me Interactive Portfolio" width="100%" />
-      </a>
-      <br><br>
-      <a href="https://github.com/Javeriaf19/creative-portfolio"><b>javeriafarhan.me</b></a>
-      <p>Interactive design-engineering portfolio with a 3D 360° project orbit, Framer Bento galleries, custom iOS video player, and 3D Notebook FlipBook.</p>
-      <a href="https://github.com/Javeriaf19/creative-portfolio">GitHub</a> · <a href="https://www.javeriafarhan.me">Live Site</a>
-      <br>
-      <sub>HTML · CSS · JavaScript · 3D Motion · Bento UI</sub>
+        <img src="assets/card-portfolio.png" alt="javeriafarhan.me Interactive Portfolio" width="88%" />
+      </a><br>
+      <a href="https://github.com/Javeriaf19/creative-portfolio"><b>javeriafarhan.me</b></a><br>
+      <sub>3D orbit portfolio, Framer Bento galleries &amp; custom Live Studio CMS.</sub><br>
+      <sub><a href="https://github.com/Javeriaf19/creative-portfolio">GitHub</a> · <a href="https://www.javeriafarhan.me">Live Site</a></sub>
     </td>
   </tr>
 </table>
